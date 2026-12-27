@@ -1,0 +1,4 @@
+{
+  "context": { "fileName": ["AGENTS.md"] },
+  "mcpServers": { "teclado": { "command": "python3", "args": ["ponte/servidor.py"] } }
+}

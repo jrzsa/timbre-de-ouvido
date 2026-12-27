@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "teclado": { "command": "python3", "args": ["${CLAUDE_PROJECT_DIR:-.}/ponte/servidor.py"] }
+  }
+}

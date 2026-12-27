@@ -1,0 +1,17 @@
+{
+ "formato": "timbre-de-ouvido/receita/1",
+ "nome": "EP Macio",
+ "autor": "Timbre de Ouvido",
+ "teclado": "korg-krome",
+ "tipo": "program",
+ "base": {"posicao": "A046", "nome": "E.Piano Mark I Line"},
+ "mudancas": {
+  "camada1.filtro.corte": 58,
+  "camada2.filtro.corte": 66,
+  "eq.agudo": 4,
+  "camada1.volume.env.solta": 36,
+  "camada2.volume.env.solta": 36
+ },
+ "por_que": "Um piano elétrico para acompanhar voz: menos brilho, para não brigar com quem canta, e a nota demora um pouco mais para sumir. A segunda camada fica um pouco mais aberta, para o som não ficar abafado.",
+ "situacao": "Gravada num Krome 61 em 26/12/2026."
+}

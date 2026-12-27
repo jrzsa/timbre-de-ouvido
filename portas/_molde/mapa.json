@@ -1,0 +1,18 @@
+{
+ "teclado": "marca-modelo",
+ "sobre": "Escreva com as suas palavras. Diga o que muda no ouvido, e não o nome técnico.",
+ "tipos": {
+  "program": {
+   "tamanho": 0,
+   "nome": [0, 16],
+   "campos": [
+    {"id": "volume_final", "pos": 16, "tipo": "num", "explica": "volume depois de tudo", "min": 0, "max": 127}
+   ],
+   "repete": [
+    {"prefixo": "camada", "vezes": 2, "passo": 100, "campos": [
+     {"id": "filtro.corte", "pos": 40, "tipo": "num", "explica": "brilho: menor é mais escuro", "min": 0, "max": 127}
+    ]}
+   ]
+  }
+ }
+}

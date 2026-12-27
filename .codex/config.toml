@@ -1,0 +1,3 @@
+[mcp_servers.teclado]
+command = "python3"
+args = ["ponte/servidor.py"]

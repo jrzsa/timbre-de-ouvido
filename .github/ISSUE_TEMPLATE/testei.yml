@@ -1,0 +1,25 @@
+name: Testei no meu teclado
+description: Conte o que você fez e o que ouviu. Vale o que deu certo e o que deu errado.
+labels: [teste]
+body:
+  - type: input
+    id: teclado
+    attributes: { label: Que teclado é o seu?, placeholder: "Marca, modelo e número de teclas" }
+    validations: { required: true }
+  - type: dropdown
+    id: caminho
+    attributes: { label: Que caminho você usou?, options: [Pela foto, Pelo cabo] }
+    validations: { required: true }
+  - type: input
+    id: ia
+    attributes: { label: Que IA você usou? }
+  - type: textarea
+    id: pedido
+    attributes: { label: O que você pediu? }
+    validations: { required: true }
+  - type: textarea
+    id: ouviu
+    attributes: { label: O que você ouviu?, description: "Com as suas palavras. Se deu erro, cole a mensagem." }
+    validations: { required: true }
+  - type: markdown
+    attributes: { value: "Não anexe cópias do seu teclado (.syx, .pcg). Elas têm som de fábrica dentro." }

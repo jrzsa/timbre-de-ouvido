@@ -1,0 +1,10 @@
+# nada de cópia de teclado aqui dentro: tem som de fábrica
+*.syx
+*.bin
+*.pcg
+*.PCG
+copias/
+gravacoes/
+__pycache__/
+.DS_Store
+.claude/settings.local.json

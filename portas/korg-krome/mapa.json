@@ -1,0 +1,138 @@
+{
+ "teclado": "korg-krome",
+ "sobre": "Escrito com as nossas palavras, e conferido com a leitura dos 1.280 sons de um Krome 61. A referência técnica é o documento MIDI Implementation, no site da Korg; ele não pode ser republicado e não está aqui.",
+ "tipos": {
+  "program": {
+   "tamanho": 1884,
+   "nome": [0, 24],
+   "campos": [
+    {"id": "camadas", "pos": 836, "tipo": "opcoes", "explica": "quantas camadas o som usa", "opcoes": ["uma", "duas", "bateria", "", "", "bateria dupla"], "bits": [0, 3], "so_leitura": true},
+    {"id": "uma_nota_por_vez", "pos": 836, "tipo": "chave", "explica": "ligado, toca uma nota por vez, como um solo de sintetizador", "bits": [7, 1]},
+    {"id": "volume_final", "pos": 612, "tipo": "num", "explica": "volume depois de tudo", "min": 0, "max": 127},
+    {"id": "eq.entrada", "pos": 856, "tipo": "num", "explica": "volume que entra no equalizador. Se estourar, diminua aqui", "min": 0, "max": 99, "bits": [0, 7]},
+    {"id": "eq.desligado", "pos": 856, "tipo": "chave", "explica": "pula o equalizador", "bits": [7, 1]},
+    {"id": "eq.grave", "pos": 859, "tipo": "sinal", "explica": "grave, de meio em meio dB: 6 é +3 dB, -6 é -3 dB", "min": -36, "max": 36},
+    {"id": "eq.medio", "pos": 860, "tipo": "sinal", "explica": "médio, de meio em meio dB", "min": -36, "max": 36},
+    {"id": "eq.medio.frequencia", "pos": 858, "tipo": "num", "explica": "onde fica o médio: 0 é 100 Hz, 165 é 10 kHz", "min": 0, "max": 165},
+    {"id": "eq.agudo", "pos": 861, "tipo": "sinal", "explica": "agudo, de meio em meio dB", "min": -36, "max": 36},
+    {"id": "efeito1.numero", "pos": 88, "tipo": "num", "explica": "número do efeito na lista do teclado. 0 é nenhum", "min": 0, "max": 193, "so_leitura": true},
+    {"id": "efeito1.ligado", "pos": 89, "tipo": "chave", "explica": "liga ou desliga este efeito", "bits": [6, 1]},
+    {"id": "efeito2.numero", "pos": 164, "tipo": "num", "explica": "número do efeito na lista do teclado. 0 é nenhum", "min": 0, "max": 193, "so_leitura": true},
+    {"id": "efeito2.ligado", "pos": 165, "tipo": "chave", "explica": "liga ou desliga este efeito", "bits": [6, 1]},
+    {"id": "efeito3.numero", "pos": 240, "tipo": "num", "explica": "número do efeito na lista do teclado. 0 é nenhum", "min": 0, "max": 193, "so_leitura": true},
+    {"id": "efeito3.ligado", "pos": 241, "tipo": "chave", "explica": "liga ou desliga este efeito", "bits": [6, 1]},
+    {"id": "efeito4.numero", "pos": 316, "tipo": "num", "explica": "número do efeito na lista do teclado. 0 é nenhum", "min": 0, "max": 193, "so_leitura": true},
+    {"id": "efeito4.ligado", "pos": 317, "tipo": "chave", "explica": "liga ou desliga este efeito", "bits": [6, 1]},
+    {"id": "efeito5.numero", "pos": 392, "tipo": "num", "explica": "número do efeito na lista do teclado. 0 é nenhum", "min": 0, "max": 193, "so_leitura": true},
+    {"id": "efeito5.ligado", "pos": 393, "tipo": "chave", "explica": "liga ou desliga este efeito", "bits": [6, 1]},
+    {"id": "geral1.numero", "pos": 468, "tipo": "num", "explica": "número do efeito geral 1", "min": 0, "max": 193, "so_leitura": true},
+    {"id": "geral1.ligado", "pos": 469, "tipo": "chave", "explica": "liga o efeito geral 1", "bits": [6, 1]},
+    {"id": "geral1.volta", "pos": 540, "tipo": "num", "explica": "volume do efeito geral 1", "min": 0, "max": 127},
+    {"id": "geral2.numero", "pos": 536, "tipo": "num", "explica": "número do efeito geral 2", "min": 0, "max": 193, "so_leitura": true},
+    {"id": "geral2.ligado", "pos": 537, "tipo": "chave", "explica": "liga o efeito geral 2", "bits": [6, 1]},
+    {"id": "geral2.volta", "pos": 541, "tipo": "num", "explica": "volume do efeito geral 2", "min": 0, "max": 127}
+   ],
+   "repete": [
+    {
+     "prefixo": "camada",
+     "vezes": 2,
+     "passo": 1,
+     "campos": [
+      {"id": "desligada", "pos": 932, "tipo": "chave", "explica": "cala esta camada", "bits": [7, 1]},
+      {"id": "mistura", "pos": 932, "tipo": "num", "explica": "volume desta camada dentro do som", "min": 0, "max": 127, "bits": [0, 7]}
+     ]
+    },
+    {
+     "prefixo": "camada",
+     "vezes": 2,
+     "passo": 440,
+     "campos": [
+      {"id": "onda.ligada", "pos": 1004, "tipo": "opcoes", "explica": "se a primeira onda desta camada está ligada", "opcoes": ["desligada", "ligada"], "so_leitura": true},
+      {"id": "onda.banco", "pos": 1005, "tipo": "opcoes", "explica": "de que banco vem a onda", "opcoes": ["mono", "estéreo", "vmt mono", "vmt estéreo"], "so_leitura": true},
+      {"id": "onda.numero", "pos": 1006, "tipo": "num16", "explica": "número da onda na lista do teclado", "min": 0, "max": 1999, "so_leitura": true},
+      {"id": "oitava", "pos": 1172, "tipo": "sinal", "explica": "sobe ou desce a camada em oitavas", "min": -2, "max": 1},
+      {"id": "tom", "pos": 1173, "tipo": "sinal", "explica": "sobe ou desce em semitons", "min": -12, "max": 12},
+      {"id": "afinacao", "pos": 1174, "tipo": "sinal16", "explica": "afinação fina, em centésimos de semitom. Um pouquinho diferente entre as camadas engrossa o som", "min": -1200, "max": 1200},
+      {"id": "vibrato", "pos": 1178, "tipo": "sinal", "explica": "quanto a afinação balança sozinha", "min": -115, "max": 115},
+      {"id": "vibrato.velocidade", "pos": 1101, "tipo": "num", "explica": "velocidade do balanço (LFO 1)", "min": 0, "max": 99},
+      {"id": "filtro.tipo", "pos": 1212, "tipo": "opcoes", "explica": "o que o filtro corta. Grave: corta o agudo e escurece. Agudo: corta o grave e afina", "opcoes": ["deixa o grave", "deixa o agudo", "deixa o meio", "tira o meio"], "bits": [0, 3]},
+      {"id": "filtro.desligado", "pos": 1212, "tipo": "chave", "explica": "pula o filtro", "bits": [7, 1]},
+      {"id": "filtro.corte", "pos": 1215, "tipo": "num", "explica": "brilho. Com o filtro que deixa o grave, menor é mais escuro e macio", "min": 0, "max": 99},
+      {"id": "filtro.ressonancia", "pos": 1216, "tipo": "num", "explica": "destaca o ponto do corte. Alto demais apita", "min": 0, "max": 99},
+      {"id": "filtro.teclado", "pos": 1217, "tipo": "sinal", "explica": "quanto as notas agudas abrem mais o filtro que as graves", "min": -99, "max": 99},
+      {"id": "filtro.envelope", "pos": 1218, "tipo": "sinal", "explica": "quanto o envelope mexe no brilho durante a nota", "min": -99, "max": 99},
+      {"id": "filtro.toque", "pos": 1219, "tipo": "sinal", "explica": "quanto tocar mais forte aumenta o envelope do brilho", "min": -99, "max": 99},
+      {"id": "filtro.env.inicio", "pos": 1272, "tipo": "sinal", "explica": "envelope do brilho: de onde o som começa", "min": -99, "max": 99},
+      {"id": "filtro.env.ataque", "pos": 1273, "tipo": "num", "explica": "envelope do brilho: tempo até o som chegar no pico: 0 é na hora, mais alto entra devagar", "min": 0, "max": 99},
+      {"id": "filtro.env.pico", "pos": 1274, "tipo": "sinal", "explica": "envelope do brilho: altura do pico", "min": -99, "max": 99},
+      {"id": "filtro.env.queda", "pos": 1275, "tipo": "num", "explica": "envelope do brilho: tempo para cair depois do pico", "min": 0, "max": 99},
+      {"id": "filtro.env.quebra", "pos": 1276, "tipo": "sinal", "explica": "envelope do brilho: altura depois da primeira queda", "min": -99, "max": 99},
+      {"id": "filtro.env.caminho", "pos": 1277, "tipo": "num", "explica": "envelope do brilho: tempo até chegar na altura que segura", "min": 0, "max": 99},
+      {"id": "filtro.env.sustenta", "pos": 1278, "tipo": "sinal", "explica": "envelope do brilho: altura enquanto a tecla está apertada", "min": -99, "max": 99},
+      {"id": "filtro.env.solta", "pos": 1279, "tipo": "num", "explica": "envelope do brilho: tempo que o som leva para sumir depois de soltar a tecla", "min": 0, "max": 99},
+      {"id": "filtro.env.fim", "pos": 1280, "tipo": "sinal", "explica": "envelope do brilho: onde ele termina depois de soltar a tecla", "min": -99, "max": 99},
+      {"id": "volume", "pos": 1324, "tipo": "num", "explica": "volume da camada", "min": 0, "max": 127},
+      {"id": "toque", "pos": 1325, "tipo": "sinal", "explica": "quanto a força do dedo muda o volume. 0 é igual para qualquer toque", "min": -99, "max": 99},
+      {"id": "tremolo", "pos": 1332, "tipo": "sinal", "explica": "quanto o volume balança sozinho", "min": -99, "max": 99},
+      {"id": "volume.env.inicio", "pos": 1344, "tipo": "num", "explica": "envelope do volume: de onde o som começa", "min": 0, "max": 99},
+      {"id": "volume.env.ataque", "pos": 1345, "tipo": "num", "explica": "envelope do volume: tempo até o som chegar no pico: 0 é na hora, mais alto entra devagar", "min": 0, "max": 99},
+      {"id": "volume.env.pico", "pos": 1346, "tipo": "num", "explica": "envelope do volume: altura do pico", "min": 0, "max": 99},
+      {"id": "volume.env.queda", "pos": 1347, "tipo": "num", "explica": "envelope do volume: tempo para cair depois do pico", "min": 0, "max": 99},
+      {"id": "volume.env.quebra", "pos": 1348, "tipo": "num", "explica": "envelope do volume: altura depois da primeira queda", "min": 0, "max": 99},
+      {"id": "volume.env.caminho", "pos": 1349, "tipo": "num", "explica": "envelope do volume: tempo até chegar na altura que segura", "min": 0, "max": 99},
+      {"id": "volume.env.sustenta", "pos": 1350, "tipo": "num", "explica": "envelope do volume: altura enquanto a tecla está apertada", "min": 0, "max": 99},
+      {"id": "volume.env.solta", "pos": 1351, "tipo": "num", "explica": "envelope do volume: tempo que o som leva para sumir depois de soltar a tecla", "min": 0, "max": 99},
+      {"id": "lado", "pos": 1393, "tipo": "num", "explica": "posição no estéreo: 1 esquerda, 64 meio, 127 direita. 0 é aleatório", "min": 0, "max": 127, "bits": [0, 7]},
+      {"id": "geral.envio1", "pos": 1394, "tipo": "num", "explica": "quanto desta camada vai para o efeito geral 1", "min": 0, "max": 127},
+      {"id": "geral.envio2", "pos": 1395, "tipo": "num", "explica": "quanto desta camada vai para o efeito geral 2", "min": 0, "max": 127}
+     ]
+    }
+   ]
+  },
+  "combi": {
+   "tamanho": 2628,
+   "nome": [0, 24],
+   "campos": [
+    {"id": "volume_final", "pos": 612, "tipo": "num", "explica": "volume depois de tudo", "min": 0, "max": 127},
+    {"id": "efeito1.numero", "pos": 88, "tipo": "num", "explica": "número do efeito na lista do teclado. 0 é nenhum", "min": 0, "max": 193, "so_leitura": true},
+    {"id": "efeito1.ligado", "pos": 89, "tipo": "chave", "explica": "liga ou desliga este efeito", "bits": [6, 1]},
+    {"id": "efeito2.numero", "pos": 164, "tipo": "num", "explica": "número do efeito na lista do teclado. 0 é nenhum", "min": 0, "max": 193, "so_leitura": true},
+    {"id": "efeito2.ligado", "pos": 165, "tipo": "chave", "explica": "liga ou desliga este efeito", "bits": [6, 1]},
+    {"id": "efeito3.numero", "pos": 240, "tipo": "num", "explica": "número do efeito na lista do teclado. 0 é nenhum", "min": 0, "max": 193, "so_leitura": true},
+    {"id": "efeito3.ligado", "pos": 241, "tipo": "chave", "explica": "liga ou desliga este efeito", "bits": [6, 1]},
+    {"id": "efeito4.numero", "pos": 316, "tipo": "num", "explica": "número do efeito na lista do teclado. 0 é nenhum", "min": 0, "max": 193, "so_leitura": true},
+    {"id": "efeito4.ligado", "pos": 317, "tipo": "chave", "explica": "liga ou desliga este efeito", "bits": [6, 1]},
+    {"id": "efeito5.numero", "pos": 392, "tipo": "num", "explica": "número do efeito na lista do teclado. 0 é nenhum", "min": 0, "max": 193, "so_leitura": true},
+    {"id": "efeito5.ligado", "pos": 393, "tipo": "chave", "explica": "liga ou desliga este efeito", "bits": [6, 1]},
+    {"id": "geral1.numero", "pos": 468, "tipo": "num", "explica": "número do efeito geral 1", "min": 0, "max": 193, "so_leitura": true},
+    {"id": "geral1.ligado", "pos": 469, "tipo": "chave", "explica": "liga o efeito geral 1", "bits": [6, 1]},
+    {"id": "geral1.volta", "pos": 540, "tipo": "num", "explica": "volume do efeito geral 1", "min": 0, "max": 127},
+    {"id": "geral2.numero", "pos": 536, "tipo": "num", "explica": "número do efeito geral 2", "min": 0, "max": 193, "so_leitura": true},
+    {"id": "geral2.ligado", "pos": 537, "tipo": "chave", "explica": "liga o efeito geral 2", "bits": [6, 1]},
+    {"id": "geral2.volta", "pos": 541, "tipo": "num", "explica": "volume do efeito geral 2", "min": 0, "max": 127}
+   ],
+   "repete": [
+    {
+     "prefixo": "parte",
+     "vezes": 16,
+     "passo": 112,
+     "campos": [
+      {"id": "program", "pos": 836, "tipo": "num", "explica": "número do Program que toca nesta parte", "min": 0, "max": 127},
+      {"id": "banco", "pos": 837, "tipo": "opcoes", "explica": "banco do Program", "opcoes": ["A", "B", "C", "D", "E", "F", "GM", "g1", "g2", "g3", "g4", "g5", "g6", "g7", "g8", "g9", "gd"]},
+      {"id": "estado", "pos": 838, "tipo": "opcoes", "explica": "se a parte toca", "opcoes": ["desligada", "ligada", "externa", "externa 2"], "bits": [5, 3]},
+      {"id": "canal", "pos": 838, "tipo": "num", "explica": "canal MIDI. 16 é o canal geral do teclado", "min": 0, "max": 16, "bits": [0, 5], "so_leitura": true},
+      {"id": "volume", "pos": 841, "tipo": "num", "explica": "volume da parte na mistura", "min": 0, "max": 127},
+      {"id": "tom", "pos": 843, "tipo": "sinal", "explica": "sobe ou desce em semitons. 12 é uma oitava", "min": -60, "max": 60},
+      {"id": "lado", "pos": 850, "tipo": "num", "explica": "posição no estéreo: 64 é o meio", "min": 0, "max": 127},
+      {"id": "geral.envio1", "pos": 851, "tipo": "num", "explica": "quanto vai para o efeito geral 1", "min": 0, "max": 127},
+      {"id": "geral.envio2", "pos": 852, "tipo": "num", "explica": "quanto vai para o efeito geral 2", "min": 0, "max": 127},
+      {"id": "tecla.mais_alta", "pos": 866, "tipo": "num", "explica": "última tecla que toca esta parte: 60 é o dó central", "min": 0, "max": 127},
+      {"id": "tecla.mais_baixa", "pos": 867, "tipo": "num", "explica": "primeira tecla que toca esta parte", "min": 0, "max": 127},
+      {"id": "toque.mais_forte", "pos": 869, "tipo": "num", "explica": "força máxima que toca esta parte", "min": 1, "max": 127},
+      {"id": "toque.mais_fraco", "pos": 870, "tipo": "num", "explica": "força mínima que toca esta parte", "min": 1, "max": 127}
+     ]
+    }
+   ]
+  }
+ }
+}
