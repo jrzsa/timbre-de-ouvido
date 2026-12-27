@@ -4,16 +4,16 @@ labels: [porta]
 body:
   - type: input
     id: teclado
-    attributes: { label: Que teclado é o seu?, placeholder: "Marca, modelo e número de teclas" }
+    attributes: { label: "Que teclado é o seu?", placeholder: "Marca, modelo e número de teclas" }
     validations: { required: true }
   - type: dropdown
     id: computador
-    attributes: { label: Que computador você usa?, options: [Mac, Windows, Linux, Não uso computador] }
+    attributes: { label: "Que computador você usa?", options: [Mac, Windows, Linux, Não uso computador] }
     validations: { required: true }
   - type: input
     id: cartao
-    attributes: { label: Cartão de visita, description: "A linha cartao_de_visita que a ferramenta achar mostra. Se não tiver, deixe em branco." }
+    attributes: { label: "Cartão de visita", description: "A linha cartao_de_visita que a ferramenta achar mostra. Se não tiver, deixe em branco." }
   - type: dropdown
     id: testa
-    attributes: { label: Você topa testar?, options: ["Sim, com calma e com cópia feita", "Só a leitura", "Por enquanto só quero acompanhar"] }
+    attributes: { label: "Você topa testar?", options: ["Sim, com calma e com cópia feita", "Só a leitura", "Por enquanto só quero acompanhar"] }
     validations: { required: true }
