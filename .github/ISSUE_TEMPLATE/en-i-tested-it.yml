@@ -1,0 +1,25 @@
+name: "English: I tested it on my keyboard"
+description: "Tell us what you did and what you heard. What worked and what didn't both count."
+labels: [teste]
+body:
+  - type: input
+    id: teclado
+    attributes: { label: "Which keyboard do you have?", placeholder: "Brand, model and number of keys" }
+    validations: { required: true }
+  - type: dropdown
+    id: caminho
+    attributes: { label: "Which path did you use?", options: ["From a photo", "Over the cable"] }
+    validations: { required: true }
+  - type: input
+    id: ia
+    attributes: { label: "Which AI did you use?" }
+  - type: textarea
+    id: pedido
+    attributes: { label: "What did you ask for?" }
+    validations: { required: true }
+  - type: textarea
+    id: ouviu
+    attributes: { label: "What did you hear?", description: "In your own words. If you got an error, paste the message." }
+    validations: { required: true }
+  - type: markdown
+    attributes: { value: "Please don't attach copies of your keyboard's memory (.syx, .pcg). They have factory sounds inside." }

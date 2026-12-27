@@ -1,0 +1,19 @@
+name: "English: I want my keyboard here"
+description: "Ask for a door (support over the cable) for your model."
+labels: [porta]
+body:
+  - type: input
+    id: teclado
+    attributes: { label: "Which keyboard do you have?", placeholder: "Brand, model and number of keys" }
+    validations: { required: true }
+  - type: dropdown
+    id: computador
+    attributes: { label: "Which computer do you use?", options: ["Mac", "Windows", "Linux", "I don't use a computer"] }
+    validations: { required: true }
+  - type: input
+    id: cartao
+    attributes: { label: "Calling card", description: "The cartao_de_visita line that the find tool (achar) shows. If you don't have it, leave this blank." }
+  - type: dropdown
+    id: testa
+    attributes: { label: "Are you up for testing?", options: ["Yes, slowly and with a backup made", "Reading only", "For now I just want to follow along"] }
+    validations: { required: true }

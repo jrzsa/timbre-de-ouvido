@@ -1,3 +1,5 @@
+**Português** · [English](en/install.md)
+
 # Ligar o teclado na IA
 
 Este caminho é para quem tem um **Mac** e um **Korg Krome**. Para os outros casos, use o [caminho da foto](pela-foto.md).

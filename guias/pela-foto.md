@@ -1,3 +1,5 @@
+**Português** · [English](en/from-a-photo.md)
+
 # Pela foto
 
 Serve para qualquer teclado que deixe editar os sons, mesmo sem computador. Você tira foto da tela, a IA explica o que cada coisa faz e diz o que mudar. Quem gira o botão e quem decide é você.

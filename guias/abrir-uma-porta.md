@@ -1,3 +1,5 @@
+**Português** · [English](en/open-a-door.md)
+
 # Abrir a porta de outro teclado
 
 Porta é a parte que sabe conversar com um teclado. A do Krome está em `portas/korg-krome`. Cada modelo precisa da sua, e só quem tem o teclado na frente consegue testar. É aí que você entra.

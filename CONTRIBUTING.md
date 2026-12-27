@@ -1,6 +1,10 @@
+**Português** · [English](CONTRIBUTING.en.md)
+
 # Como ajudar
 
 Este projeto é de quem toca. Você não precisa saber programar para fazer diferença aqui.
+
+Pode escrever em português ou em inglês.
 
 ## Se você toca
 

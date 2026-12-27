@@ -1,3 +1,5 @@
+**Português** · [English](en/recipes.md)
+
 # Receitas
 
 Uma receita diz de que som partir e o que mudar nele. É como a de cozinha: ela não leva o bolo junto. Assim a gente compartilha o trabalho sem copiar o som do fabricante.

@@ -1,3 +1,5 @@
+**Português** · [English](README.en.md)
+
 # Korg Krome
 
 | | Krome 61 | Krome 73 e 88 | Krome EX |

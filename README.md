@@ -1,3 +1,5 @@
+**Português** · [English](README.en.md)
+
 # Timbre de Ouvido
 
 **Projeto aberto para criar sons no seu teclado conversando com uma IA.**
@@ -59,7 +61,3 @@ Pelo cabo, tudo o que a ponte lê do teclado vira texto na conversa, e texto um 
 ## Quer ajudar?
 
 Tem lugar para quem só toca: testar e contar o que ouviu já ajuda muito. Veja [CONTRIBUTING.md](CONTRIBUTING.md).
-
----
-
-*In English: Timbre de Ouvido lets an AI assistant read, edit, audition and store sounds on a keyboard over USB MIDI, through a small dependency-free MCP server. Korg Krome 61 on macOS only for now; reading, auditioning, storing and restoring Programs and Combis were tested on one unit. Apache 2.0. Contributions for other keyboards are welcome, in any language.*
